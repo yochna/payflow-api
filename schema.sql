@@ -256,3 +256,4 @@ CREATE INDEX IF NOT EXISTS idx_webhooks_retry ON webhook_events (status, next_re
 CREATE INDEX IF NOT EXISTS idx_webhooks_merchant ON webhook_events (merchant_id, created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_audit_entity ON audit_logs (entity_type, entity_id);
 CREATE INDEX IF NOT EXISTS idx_audit_performed_by ON audit_logs (performed_by, created_at DESC);
+
